@@ -1,0 +1,1 @@
+# Sales Dashboard\n\nAn interactive Streamlit dashboard for exploring `sales_data.csv`, with KPIs, charts and sidebar filters.\n\n## Project structure\n\n```text\napp.py\nrequirements.txt\ndata/\n  sales_data.csv\n```\n
